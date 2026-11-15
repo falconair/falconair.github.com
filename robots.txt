@@ -6,3 +6,8 @@ User-agent: *
 Allow: /
 
 Sitemap: {{ "/sitemap.xml" | absolute_url }}
+# Skill Tracer is served under this domain at /skills/ but is built and published from
+# a separate repository (falconair/skills), so jekyll-sitemap cannot see its ~970 pages.
+# A crawler only reads the robots.txt at the host root, which is this one, so its sitemap
+# has to be named here or nothing points at it.
+Sitemap: {{ "/skills/sitemap.xml" | absolute_url }}
