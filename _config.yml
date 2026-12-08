@@ -11,6 +11,7 @@ lang: en_US
 author:
   name: Shahbaz Chaudhary
   email: shahbazc@gmail.com
+  twitter: shahbazac
   # Same titles as the resume, in the same order as works_for below
   job_title:
     - Senior Manager, Data Science
@@ -18,6 +19,7 @@ author:
   same_as:
     - https://github.com/falconair
     - https://www.linkedin.com/in/shahbaz-chaudhary/
+    - https://x.com/shahbazac
   # Topics for schema.org knowsAbout, read by search engines and LLM crawlers
   knows_about:
     - FIX protocol

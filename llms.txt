@@ -20,7 +20,7 @@ permalink: /llms.txt
 - Teaching (2019–present): Adjunct Associate Professor at the University of Chicago, teaching Python for data science, Python for ML engineering, and software developer tools for finance to graduate students. Over 600 students in about 30 sections.
 - Education: MS in Analytics, University of Chicago; BS in Computer Science, University of Michigan.
 - Resume: the [complete resume in Markdown]({{ "/resume.md" | absolute_url }}) has every job since 2000 in full, plus courses taught, patents and publications. The [web page]({{ "/resume" | absolute_url }}) is a short, human-readable version of the same resume.
-- Contact: {{ site.author.email }} · [GitHub](https://github.com/falconair) · [LinkedIn](https://www.linkedin.com/in/shahbaz-chaudhary/)
+- Contact: {{ site.author.email }} · [GitHub](https://github.com/falconair) · [LinkedIn](https://www.linkedin.com/in/shahbaz-chaudhary/) · [X](https://x.com/shahbazac)
 
 ## Apps
 {% for app in site.data.apps %}
