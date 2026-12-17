@@ -46,7 +46,7 @@ Software engineer and data scientist with over 25 years in financial services: a
 
 **Senior Manager, Data Science | Charles Schwab | Chicago, IL | Jul 2017 – Present**
 
-*Part of Schwab's AI/ML center of excellence, the 50+-person central data science organization*
+*Part of Schwab's AI/ML center of excellence, its central data science organization*
 
 - Building an agentic data scientist: it takes a question in plain English and returns a finished report, turning work that took days into an hour or two
   - Plans the analysis, gathers the data, and changes course when a hypothesis fails
@@ -73,7 +73,7 @@ Software engineer and data scientist with over 25 years in financial services: a
 - Built a market data warehouse for teaching: a DuckDB database over Parquet files of tick-level trades and quotes for U.S. stocks, stored in Hetzner's S3-compatible object storage
 - Courses taught (over 600 students in about 30 sections; several sections in some quarters):
   - FINM 32400 Python for Financial Data Science, renamed Software Developer Tools for Finance: Autumn 2025, Summer 2026, Autumn 2026
-  - ADSP 32026 Advanced Python for Data Science, renamed Python for ML Engineering: Winter 2024, Winter 2025, Spring 2025, Summer 2025, Winter 2026, Spring 2026
+  - ADSP 32026 Advanced Python for Data Science, renamed Python for ML Engineering: Winter 2024, Winter 2025, Spring 2025, Summer 2025, Winter 2026
   - MSCA/ADSP 37021 Python for Data Science: Spring 2023, Autumn 2023, Spring 2024, Spring 2025
   - MSCA 37014 Python for Analytics: Summer 2019, Winter 2020, Summer 2020, Winter 2021, Winter 2022, Winter 2023
   - MSCA 37010 Programming for Analytics: Autumn 2019, Autumn 2021, Autumn 2022
