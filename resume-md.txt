@@ -61,6 +61,7 @@ Software engineer and data scientist with over 25 years in financial services: a
 - Prepared Schwab's environment for LLM use, testing open models and creating templates for data scientists
 - Worked with partners to onboard Schwab's client chatbot, which serves all Schwab clients, to a new channel
 - Built the initial infrastructure for the chatbot's analytics
+- Work in Google Cloud (BigQuery and Cloud Storage), Dataiku, GitHub Copilot and Microsoft 365 Copilot
 
 **Adjunct Associate Professor (2026 – present); Adjunct Lecturer (2019 – 2026) | University of Chicago | Chicago, IL | 2019 – Present**
 
@@ -69,6 +70,7 @@ Software engineer and data scientist with over 25 years in financial services: a
 - Teach Python, software engineering and ML engineering to graduate students in data science and financial mathematics
 - Developed a custom Jupyter plugin and an associated website for real-time review of, and feedback on, students' in-class assignments: [postcell.io](https://postcell.io)
 - Created a Gradescope assignment that lets students test out of the Python classes; it was offered to over 400 incoming students in 2024
+- Built a market data warehouse for teaching: a DuckDB database over Parquet files of tick-level trades and quotes for U.S. stocks, stored in Hetzner's S3-compatible object storage
 - Courses taught (over 600 students in about 30 sections; several sections in some quarters):
   - FINM 32400 Python for Financial Data Science, renamed Software Developer Tools for Finance: Autumn 2025, Summer 2026, Autumn 2026
   - ADSP 32026 Advanced Python for Data Science, renamed Python for ML Engineering: Winter 2024, Winter 2025, Spring 2025, Summer 2025, Winter 2026, Spring 2026
