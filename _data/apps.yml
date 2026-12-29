@@ -66,3 +66,12 @@
   description: >-
     Build training labels when there is no ground truth. Mark a few examples on
     a 2D map of your data and it ranks every remaining row for review.
+
+- name: Shared whiteboard
+  url: https://board.shahbazac.com
+  image: /img/apps/shared-whiteboard.webp
+  tag: AI conversation
+  description: >-
+    Under development. A third channel for talking with AI, beside text and
+    voice: a board that you and your AI both see and draw on, in any
+    conversation. Not open for sign-up yet.
